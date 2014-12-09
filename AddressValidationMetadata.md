@@ -9,7 +9,7 @@ This document explains how to use Google's open-source address metadata to valid
 
 The data is publicly available at this location:
 
-http://i18napis.appspot.com/address/
+http://i18napis.appspot.com/address
 
 Data for each country is available by building a key, and appending it to the hyperlink above (possibly applying URI percent escaping where necessary).
 
@@ -129,7 +129,7 @@ country: "US"
 
 An open-source library in Java, optimised for running on Android, has been written that uses this metadata to provide an input form with country-specific fields, that can be used to enter addresses. It is also able to validate addresses. For more information, visit the website:
 
-http://code.google.com/p/libaddressinput/
+https://github.com/googlei18n/libaddressinput/tree/master/java
 
 # Acknowledgement
 This document was originally written by lararennie at google.com
