@@ -9,7 +9,7 @@ This document explains how to use Google's open-source address metadata to valid
 
 The data is publicly available at this location:
 
-http://i18napis.appspot.com/address
+https://chromium-i18n.appspot.com/ssl-address
 
 Data for each country is available by building a key, and appending it to the hyperlink above (possibly applying URI percent escaping where necessary).
 
@@ -23,9 +23,9 @@ Keys consist of a root called "data", followed by the ISO 3166-2 country code, s
 
 For example, for Canada there are two keys, **data/CA** and **data/CA--fr** which result in the data URLs:
 
-http://i18napis.appspot.com/address/data/CA
+https://chromium-i18n.appspot.com/ssl-address/data/CA
 
-http://i18napis.appspot.com/address/data/CA--fr
+https://chromium-i18n.appspot.com/ssl-address/data/CA--fr
 
 _Checking for Sub-Regions:_
 
@@ -39,7 +39,7 @@ Correspondingly, data exists for the keys **data/CA/AB** through to **data/CA/YT
 
 There will also be data for the French version, such as **data/CA/NB--fr**, where the value for the ` name ` is “` Nouveau-Brunswick `“ instead of ”` New Brunswick `“. Note however that the keys for a sub-region are language specific and it is not safe to assume that sub-region keys for an alternate language will be in the same order, or even the same script (see **data/HK** and **data/HK--en**, which have sub\_keys values "九龍~香港島~新界" and “Hong Kong Island~Kowloon~New Territories” respectively).
 
-Such a hierarchy may be up to four levels deep. For example, for Brazil the key **data/BR/AC/Acrelândia** contains the data for the city of Acrelândia, in the province of Acre (known by its abbreviation AC). Note that the accented character in the key must be percent escaped in the URL (i.e. “http://i18napis.appspot.com/address/data/BR/AC/Acrel%C3%A2ndia”).
+Such a hierarchy may be up to four levels deep. For example, for Brazil the key **data/BR/AC/Acrelândia** contains the data for the city of Acrelândia, in the province of Acre (known by its abbreviation AC). Note that the accented character in the key must be percent escaped in the URL (i.e. “https://chromium-i18n.appspot.com/ssl-address/data/BR/AC/Acrelândia”).
 
 **Reading the JSON:**
 
