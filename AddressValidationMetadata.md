@@ -39,7 +39,7 @@ Correspondingly, data exists for the keys **data/CA/AB** through to **data/CA/YT
 
 There will also be data for the French version, such as **data/CA/NB--fr**, where the value for the ` name ` is “` Nouveau-Brunswick `“ instead of ”` New Brunswick `“. Note however that the keys for a sub-region are language specific and it is not safe to assume that sub-region keys for an alternate language will be in the same order, or even the same script (see **data/HK** and **data/HK--en**, which have sub\_keys values "九龍~香港島~新界" and “Hong Kong Island~Kowloon~New Territories” respectively).
 
-Such a hierarchy may be up to four levels deep. For example, for Brazil the key **data/BR/AC/Acrelândia** contains the data for the city of Acrelândia, in the province of Acre (known by its abbreviation AC). Note that the accented character in the key must be percent escaped in the URL (i.e. “https://chromium-i18n.appspot.com/ssl-address/data/BR/AC/Acrelândia”).
+Such a hierarchy may be up to four levels deep. For example, for Brazil the key **data/BR/AC/Acrelândia** contains the data for the city of Acrelândia, in the province of Acre (known by its abbreviation AC). Note that the accented character in the key must be percent escaped in the URL (i.e. "https://chromium-i18n.appspot.com/ssl-address/data/BR/AC/Acrelândia").
 
 **Reading the JSON:**
 
