@@ -129,7 +129,7 @@ country: "US"
 
 An open-source library in Java, optimised for running on Android, has been written that uses this metadata to provide an input form with country-specific fields, that can be used to enter addresses. It is also able to validate addresses. For more information, visit the website:
 
-https://github.com/googlei18n/libaddressinput/tree/master/java
+https://github.com/googlei18n/libaddressinput/tree/master/android
 
 # Acknowledgement
 This document was originally written by lararennie at google.com
